@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "presentations": [
+    {
+      "id": "diarreia-pediatria",
+      "title": "Diarreia na pediatria",
+      "specialty": "Pediatria",
+      "path": "apresentacoes/pediatria/diarreia.html",
+      "version": "11.0",
+      "updated": "2026-12-09"
+    }
+  ]
+}
