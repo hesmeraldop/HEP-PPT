@@ -7,7 +7,8 @@
       "specialty": "Pediatria",
       "path": "apresentacoes/pediatria/diarreia.html",
       "version": "11.0.1",
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "commit": "ae0d01968f02c19301eade32bce5a0ebc3e364eb"
     }
   ]
 }
